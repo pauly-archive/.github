@@ -9,7 +9,7 @@
 | `music-lab` | CI and Deploy | main push 와 PR 과 수동 | 검사와 빌드 뒤 Pages 배포 |
 | `art-lab` | CI and Deploy | main push 와 PR 과 수동과 매일 한국 시각 05:20 | 박물관 공개 자료를 받아 검사한 뒤 Pages 배포 |
 | `cooking-lab` | CI and Deploy | main push 와 PR 과 수동 | 검사와 빌드 뒤 Pages 배포 |
-| `cooking-lab` | MFDS recipe preview | 수동 | 식약처 레시피를 검토용 파일로만 받습니다. 저장소에는 쓰지 않습니다 |
+| `cooking-lab` | MFDS recipe preview | 수동 | 식약처 레시피를 검토용 파일로만 받습니다. 저장소에는 쓰지 않습니다. 전체 자료는 싣지 않기로 해서 지금은 쓰지 않습니다 |
 | `travel-lab` | CI and Deploy | main push 와 PR 과 수동 | 검사와 빌드 뒤 Pages 배포 |
 | `travel-lab` | Refresh travel data | 매주 월요일 한국 시각 06:23 | 세계유산과 도시 관광지 자료 갱신 |
 | `certdeck` | CertDeck | main push 와 PR 과 수동 | 검사와 빌드 뒤 Pages 배포 |
