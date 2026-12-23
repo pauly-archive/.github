@@ -26,7 +26,9 @@ flowchart LR
 
 ## 화면 구조
 
-- Music Lab 과 Art Lab 과 Cooking Lab 과 Travel Lab 은 React 단일 페이지 앱입니다. GitHub Pages 가 앱 안 경로를 모르므로 빌드 때 `index.html` 을 `404.html` 로 복사해 어느 주소로 들어와도 앱이 열리게 합니다. 이런 주소는 HTTP 상태가 404 여도 화면은 정상입니다
+- Music Lab 과 Art Lab 과 Cooking Lab 과 Travel Lab 은 React 단일 페이지 앱입니다. GitHub Pages 가 앱 안 경로를 모르므로 빌드 때 `index.html` 을 `404.html` 로 복사해 어느 주소로 들어와도 앱이 열리게 합니다
+- 빌드 때 화면 주소와 공개 자료 상세 주소마다 `index.html` 과 같은 내용의 html 도 만듭니다. GitHub Pages 는 `/cooking-lab/dishes` 요청에 `dishes.html` 을 200 으로 주므로 이 주소들은 바로 들어와도 HTTP 상태가 200 입니다
+- 브라우저에만 있는 내 기록과 외부 API 로 그때그때 찾는 작품의 주소는 미리 만들 수 없어 `404.html` 이 받습니다. 이런 주소는 HTTP 상태가 404 여도 화면은 정상입니다
 - CertDeck 은 탭으로 화면을 바꾸는 React 앱입니다
 - Great Scott 지도는 빌드 도구 없는 한 화면짜리 사이트와 글마다 만든 정적 페이지입니다
 
