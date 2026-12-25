@@ -24,6 +24,8 @@
 | GET | `/api/v1/projects/{앱}/records/{키}` | 기록과 버전 읽기 | 필요 |
 | PUT | `/api/v1/projects/{앱}/records/{키}` | 기록 만들기와 고치기 | 필요 |
 | DELETE | `/api/v1/projects/{앱}/records/{키}` | 그 기록만 삭제 | 필요 |
+| POST | `/api/v1/certdeck/unlock` | CertDeck 말하기 탭 잠금 코드 확인 | 없음 |
+| GET | `/api/v1/certdeck/opic` | CertDeck OPIc 연습 문항. 주인 계정만 받음 | 필요 |
 
 - 앱 이름은 `music-lab` 과 `certdeck` 과 `great-scott-map` 과 `art-lab` 과 `cooking-lab` 과 `travel-lab` 입니다
 
